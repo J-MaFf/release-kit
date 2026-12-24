@@ -156,6 +156,14 @@ Releases of release-kit itself are tagged `vX.Y.Z`, and the major tag `v1` is mo
 `v1.x.y`. Call `@v1` to get fixes without editing every repository, or a full commit SHA to pin
 exactly. A change that would break a caller gets a new major tag.
 
+After each `vX.Y.Z` release, move `v1` to it with a signed tag:
+
+```bash
+git tag -s -f v1 vX.Y.Z^{commit} && git push -f origin v1
+```
+
+A tag ruleset on `v*` lets only the repository admin create, move or delete these tags.
+
 ## Develop
 
 ```powershell

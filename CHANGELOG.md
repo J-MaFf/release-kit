@@ -8,6 +8,7 @@ All notable changes to this project are documented here. The format follows
 
 ### Added
 
+- The README's "Versions of release-kit" section says how to move `v1` after a release, and that a tag ruleset limits `v*` tags to the repository admin ([#7](https://github.com/J-MaFf/release-kit/issues/7)).
 - merge-gate caller (`.github/workflows/merge-gate.yml`): the required check that keeps the claude-sandbox App from merging its own PRs; logic in the reusable J-MaFf/.github merge-gate.yml.
 
 ## [1.1.0] - 2026-10-10
