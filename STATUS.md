@@ -42,7 +42,6 @@ None.
 
 - Cut J-MaFf/winget-app-setup's first release through it once J-MaFf/winget-app-setup#285 and #287 merge.
 - Pilot the updater in J-MaFf/powershell-profile-system (J-MaFf/powershell-profile-system#14), which today `git pull`s `main` on every shell start, and release it there.
-- A tag ruleset here so only the owner can move `v1`.
 
 ## Prerequisites to Run
 
